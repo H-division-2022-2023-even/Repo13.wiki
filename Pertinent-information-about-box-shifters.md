@@ -26,7 +26,7 @@ Links reffered:
 ## Information Collected by various sources
 |SI.NO|electronical comp|mechanical comp|mechanism|links|
 |-----|-----------------|---------------|---------|-----|
-|1|DCmotors, Switches, coupling|Rods, joints,Mounts, Base Frame, Screws & Bolt|The rotary motion is converted in to linear motion by the crank and mechanical linkages arrangement|https://nevonprojects.com/box-transport-mechanism-project| 
+|1|DCmotors, Switches, coupling|Rods, joints,Mounts, Base Frame, Screws & Bolt,power source|The rotary motion is converted in to linear motion by the crank and mechanical linkages arrangement|https://nevonprojects.com/box-transport-mechanism-project| 
  
 [image](https://i.pinimg.com/474x/d1/02/a4/d102a45b4616e43748486055be775000.jpg)
 
