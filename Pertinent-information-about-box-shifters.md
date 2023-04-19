@@ -21,7 +21,12 @@ FUNCTIONAL DESCRIPTION OF THE PROJECT
 
 The functional description of the project work is explained in brief here. For better understanding, the total project work is divided into various blocks and each block explanation is provided here. The complete block diagram of this project work is provided in the next chapter. The following is the description of overall function of the odule. A box shifting machine is used to transfer boxes/cartons generally on an assembly line. Industries worldwide use conveyors as a mechanism to transport boxes from place to place. This mechanism includes strong belts, pulleys and heavy motors to rotate the pulley to move the conveyor. As an alternative to this conveyor type, more simple and comfortable machine using four bar mechanism can be used. This box shifting machine helps in transfer of boxes smoothly by use of four bars with a simple arrangement. The four bar mechanism includes four links. One link is fixed and the other links act as crank, follower and connecting rod. The rotary motion of the crank is transferred to the follower by using connecting rod and is converted to the same rotary motion. This machine requires an electric motor to provide input to the system.
 
-Links reffered:
+## Links referred:
+1.[video](https://www.ijert.org/box-transfer-mechanism-through-kinematic-link)
+2.[video](https://www.slideshare.net/awadheshyadav1/box-transport-mechanism-70471222)
+3.[video](http://data.conferenceworld.in/ICSTM7/18.pdf)
+4.[video](http://www.iejrd.com/index.php/%20/article/view/1352)
+
 
 ## Information Collected by various sources
 |SI.NO|electronical comp|mechanical comp|mechanism|links|
