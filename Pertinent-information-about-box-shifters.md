@@ -4,20 +4,20 @@ The box moving or shifting set up has a simple mechanism, operated with crank an
 
 machine. A great many manufacturers of fancy wrapped or covered cardboard boxes used for packaging candies, cakes and other confections, cosmetics and other articles are equipped computer- aided technologies [CAD, CAM]), to control industrial machinery and processes, reducing the need for human intervention. In the scope of industrialization, automation is a step beyond mechanization. Whereas mechanization provided human operators with machinery to assist them with the muscular requirements of work, automation greatly reduces the need for human sensory and mental requirements as well. Processes and systems can also be automated. Automation plays an increasingly important role in the world economy and in daily experience. Engineers strive to combine automated devices with mathematical and organizational tools to create complex systems for a rapidly expanding range of applications and human activities.
      
-Application
-Can use this mechanism in medical production fields.
-It also can be used in bottle filling process.
-Can use this mechanism in cool drinks production.
+### Application
+* It Can use this mechanism in medical production fields.
+* It also can be used in bottle filling process.
+* It Can use this mechanism in cool drinks production.
 
-ADVANTAGES
-Lubricants not required.
-Simple to construct.
-Low speed motor is sufficient.
-Easy maintenance.
-Less skilled operator is sufficient.
-Noise of operation is reduced.
+### ADVANTAGES
+1. Lubricants not required.
+1. Simple to construct.
+1. Low speed motor is sufficient.
+1. Easy maintenance.
+1. Less skilled operator is sufficient.
+1. Noise of operation is reduced.
 
-FUNCTIONAL DESCRIPTION OF THE PROJECT
+ ### FUNCTIONAL DESCRIPTION OF THE PROJECT
 
 The functional description of the project work is explained in brief here. For better understanding, the total project work is divided into various blocks and each block explanation is provided here. The complete block diagram of this project work is provided in the next chapter. The following is the description of overall function of the odule. A box shifting machine is used to transfer boxes/cartons generally on an assembly line. Industries worldwide use conveyors as a mechanism to transport boxes from place to place. This mechanism includes strong belts, pulleys and heavy motors to rotate the pulley to move the conveyor. As an alternative to this conveyor type, more simple and comfortable machine using four bar mechanism can be used. This box shifting machine helps in transfer of boxes smoothly by use of four bars with a simple arrangement. The four bar mechanism includes four links. One link is fixed and the other links act as crank, follower and connecting rod. The rotary motion of the crank is transferred to the follower by using connecting rod and is converted to the same rotary motion. This machine requires an electric motor to provide input to the system.
 
