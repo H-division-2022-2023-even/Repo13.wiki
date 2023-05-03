@@ -6,3 +6,10 @@ A box manufacturer packs boxes in the industry and stores them in place .Now, he
 |01|machine should be semiautomatic|
 |02|machine should be portable|
 |03|machine should be user friendly|
+
+### Version 13.1
+Design a semiautomatic box shifting machine , which is able to do box shifting process easily and safely. It should be portable and user friendly.
+## Constraints
+|SI.NO|Constraints|
+|-----|-----------|
+|01|
