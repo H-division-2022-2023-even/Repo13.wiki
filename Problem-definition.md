@@ -12,4 +12,5 @@ Design a semiautomatic box shifting machine , which is able to do box shifting p
 ## Constraints
 |SI.NO|Constraints|
 |-----|-----------|
-|01|
+|01|machine should be less weighted i.e 2-3 kg|
+|02|
