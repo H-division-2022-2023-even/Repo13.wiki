@@ -3,4 +3,6 @@ A box manufacturer packs boxes in the industry and stores them in place .Now, he
 ## Client's Objectives.
 |SI.NO|OBJECTIVES|
 |-----|----------|
-|01|
+|01|machine should be semiautomatic|
+|02|machine should be portable|
+|03|machine should be user friendly|
