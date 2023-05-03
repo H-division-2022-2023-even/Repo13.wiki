@@ -13,4 +13,8 @@ Design a semiautomatic box shifting machine , which is able to do box shifting p
 |SI.NO|Constraints|
 |-----|-----------|
 |01|machine should be less weighted i.e 2-3 kg|
-|02|
+|02|cuboidal with 4 cubic ft|
+|03|should shift boxes of size 15cm*8cm*8cm|
+|04|should shift 8 boxes per minute|
+|05|It should work for 10 hours continously|
+|
