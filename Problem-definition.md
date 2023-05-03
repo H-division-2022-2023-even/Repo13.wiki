@@ -21,3 +21,9 @@ Design a semiautomatic box shifting machine , which is able to do box shifting p
 |07|made up of acrylite or foam sheets|
 ### version 13.2
 Design a semiautomatic box shifting machine , which is able to do box shifting process easily and safely. It should be portable and user friendly. It should be cuboidal of volume 4 cubic feet. It should be able to shift 8 boxes per minute. It's budget should not exceed RS 5000 and should work continuously for 10 hours.
+
+## Functions
+|SI.NO|Functions|
+|-----|---------|
+|01|
+|02|
