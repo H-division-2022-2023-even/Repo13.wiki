@@ -1,2 +1,1 @@
-**A box shifting machine is a type of equipment designed to move boxes or containers from one location to another. The machine can be operated manually or automatically, depending on the design and configuration. Here are some key pieces of information about box shifting machines:
-**
+# Box shifting using coneveyr belt
