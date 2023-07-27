@@ -10,3 +10,8 @@
 |Nuts and bolts||Radius(m)|t(m)|v(m^3)|wt(kg)|  |v(m^3)|wt(kg)|unit EE(MJ/Kg)||||||||
 ||0.02|0.004||0.000001|0.00777|32|0.000032|0.2486|153|38.035|
 ||0.01|0.003||0.000000282|0.00218|6|0.00000169|0.01308|153|2.0012|
+## TOTAL EMBODED ENERGY=207.65(MJ/Kg)
+### Alternatives|
+1.Polycarbonate sheet with density 1180 kg/m^3.|
+2.Rockwool board with density 120 kg/m^3. 
+
